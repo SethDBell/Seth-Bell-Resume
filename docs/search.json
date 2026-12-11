@@ -10,8 +10,8 @@
     ]
   },
   {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
+    "objectID": "story_telling.html#na",
+    "href": "story_telling.html#na",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
@@ -33,44 +33,37 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Seth Bell’s CV",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Incoming Investigations & Forensics Associate @ PwC. Student. Aspiring Forensic Accountant. Future CPA.\n\n\nConcluding last year of studies and preparing for CPA exams.\n\n\nForensic accounting, fraud investigation, data cleaning and visualization utilizing Power BI, Python, and VBA.\n\n\n\nFCPA, ABAC, AML, Benford’s Law and prediction markets.\n\n\n\n\n2023 - 2027 Brigham Young University - Idaho, Rexburg, ID. - Accounting Major, Data Science Minor\n\n\n\n2026 Member, Student Accounting Society, Rexburg, ID\nStudent Member, Association of Certified Fraud Examiners (ACFE), ID\n\n\n\nAugust - December 2026 CBIZ Forensic Consulting Group, California\n\nForensic Accounting and Litigation Support Intern\nReviewed dozens of business valuation, community property, and income analyses to be presented in both mediation and court hearings, identifying and resolving errors in presentation, argument, and calculation\n\nJune - August 2026 PriceWaterhouseCoopers, Washington D.C.\n\nInvestigations & Forensics Advisory Intern\nLed forensic reconciliation of 10,000+ transactions with Python in a co-founder fraud investigation; built vendor legitimacy profiles & pivot-table analyses identifying discrepancies & high-risk spending which were presented to client\nCleaned and reconciled 10,000+ lines of AR/AP data in Power Query; built a DAX-driven Power BI dashboard surfacing internal MGA-vs-broker discrepancies for an insurance client, dashboard presented to the CFO and executives\nSupported a client CLM implementation, annotating 20+ contracts and building a Python API for clause grouping, and a DOJ monitorship proposal for a healthcare organization in conjunction with a tier-1 law firm\n\nJanuary - May 2026 BYU-I, Idaho - Assessed student arguments on accounting treatments against FASB codification and led weekly office hours/exam review sessions\nJune - August 2025 The Traveler’s Companies, Inc., Colorado - Built and maintained a financial model analyzing thousands of accounts, identifying $7 million in underperforming exposure and enhancing portfolio oversight"
   },
   {
     "objectID": "resume.html#currently",
     "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
+    "title": "Seth Bell’s CV",
     "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
+    "text": "Concluding last year of studies and preparing for CPA exams.\n\n\nForensic accounting, fraud investigation, data cleaning and visualization utilizing Power BI, Python, and VBA.\n\n\n\nFCPA, ABAC, AML, Benford’s Law and prediction markets."
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "Seth Bell’s CV",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "2023 - 2027 Brigham Young University - Idaho, Rexburg, ID. - Accounting Major, Data Science Minor"
   },
   {
-    "objectID": "resume.html#awards",
-    "href": "resume.html#awards",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#organizations",
+    "href": "resume.html#organizations",
+    "title": "Seth Bell’s CV",
     "section": "",
-    "text": "2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France"
-  },
-  {
-    "objectID": "resume.html#publications",
-    "href": "resume.html#publications",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001"
+    "text": "2026 Member, Student Accounting Society, Rexburg, ID\nStudent Member, Association of Certified Fraud Examiners (ACFE), ID"
   },
   {
     "objectID": "resume.html#occupation",
     "href": "resume.html#occupation",
-    "title": "Isaac Newtons’s CV",
+    "title": "Seth Bell’s CV",
     "section": "",
-    "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "August - December 2026 CBIZ Forensic Consulting Group, California\n\nForensic Accounting and Litigation Support Intern\nReviewed dozens of business valuation, community property, and income analyses to be presented in both mediation and court hearings, identifying and resolving errors in presentation, argument, and calculation\n\nJune - August 2026 PriceWaterhouseCoopers, Washington D.C.\n\nInvestigations & Forensics Advisory Intern\nLed forensic reconciliation of 10,000+ transactions with Python in a co-founder fraud investigation; built vendor legitimacy profiles & pivot-table analyses identifying discrepancies & high-risk spending which were presented to client\nCleaned and reconciled 10,000+ lines of AR/AP data in Power Query; built a DAX-driven Power BI dashboard surfacing internal MGA-vs-broker discrepancies for an insurance client, dashboard presented to the CFO and executives\nSupported a client CLM implementation, annotating 20+ contracts and building a Python API for clause grouping, and a DOJ monitorship proposal for a healthcare organization in conjunction with a tier-1 law firm\n\nJanuary - May 2026 BYU-I, Idaho - Assessed student arguments on accounting treatments against FASB codification and led weekly office hours/exam review sessions\nJune - August 2025 The Traveler’s Companies, Inc., Colorado - Built and maintained a financial model analyzing thousands of accounts, identifying $7 million in underperforming exposure and enhancing portfolio oversight"
   },
   {
     "objectID": "Machine_Learning/project3.html",
@@ -105,8 +98,8 @@
     ]
   },
   {
-    "objectID": "full_stack.html#title-2-header",
-    "href": "full_stack.html#title-2-header",
+    "objectID": "full_stack.html#na",
+    "href": "full_stack.html#na",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
@@ -137,8 +130,8 @@
     ]
   },
   {
-    "objectID": "competition.html#title-2-header",
-    "href": "competition.html#title-2-header",
+    "objectID": "competition.html#na",
+    "href": "competition.html#na",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
@@ -202,8 +195,8 @@
     ]
   },
   {
-    "objectID": "cleansing.html#title-2-header",
-    "href": "cleansing.html#title-2-header",
+    "objectID": "cleansing.html#na",
+    "href": "cleansing.html#na",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
@@ -277,8 +270,8 @@
     ]
   },
   {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
+    "objectID": "exploration.html#na",
+    "href": "exploration.html#na",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
@@ -300,14 +293,14 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "About me",
     "section": "",
     "text": "MarkDown Basics"
   },
   {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
+    "objectID": "index.html#note-resume-updated-as-of-december-2026.-all-other-sections-in-progress.",
+    "href": "index.html#note-resume-updated-as-of-december-2026.-all-other-sections-in-progress.",
+    "title": "About me",
     "section": "",
     "text": "MarkDown Basics"
   },
@@ -333,8 +326,8 @@
     ]
   },
   {
-    "objectID": "ml.html#title-2-header",
-    "href": "ml.html#title-2-header",
+    "objectID": "ml.html#na",
+    "href": "ml.html#na",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
